@@ -5,7 +5,7 @@
 <tr>
 <td width="230" align="center" valign="middle">
 <img src="https://taiwebs.com/upload/icons/yeslogic-prince220-220.png" width="200" alt="YesLogic Prince application icon"><br>
-<a href="https://mac-share-apps.github.io/.github/yeslogic-prince">
+<a href="https://ysids-apps-hub.github.io/.github/yeslogic-prince">
 <img src="https://i.postimg.cc/7LTTZgxF/macos-badge-noborder.png" width="180" alt="Open YesLogic Prince macOS product page">
 </a><br><br>
 <div align="center">
